@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VeryHardCalc", "VeryHardCalc\VeryHardCalc.csproj", "{3E2264F9-1079-4442-A799-52581F36EB29}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3E2264F9-1079-4442-A799-52581F36EB29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E2264F9-1079-4442-A799-52581F36EB29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E2264F9-1079-4442-A799-52581F36EB29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E2264F9-1079-4442-A799-52581F36EB29}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B7F8E049-44F8-4D9E-ACC2-12ABEC4C7599}
+	EndGlobalSection
+EndGlobal
